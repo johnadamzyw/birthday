@@ -1,0 +1,10 @@
+{
+  "name": "粒子蛋糕",
+  "description": "Interactive Three.js colorful birthday cake, romantic 3D heart, and number gestures controlled in real-time using MediaPipe Hand Tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
